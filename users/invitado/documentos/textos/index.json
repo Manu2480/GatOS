@@ -1,0 +1,25 @@
+{
+  "uno": {
+    "restored_at": "2024-10-26T13:23:22.276475",
+    "last_modified": "2024-10-26T13:23:22.276475",
+    "size": 26,
+    "type": "text"
+  },
+  "dos": {
+    "restored_at": "2024-10-26T15:44:37.494595",
+    "last_modified": "2024-10-26T15:44:37.494595",
+    "size": 30,
+    "type": "text"
+  },
+  "tres": {
+    "restored_at": "2024-10-26T15:53:06.415895",
+    "last_modified": "2024-10-26T15:53:06.415895",
+    "size": 17,
+    "type": "text"
+  },
+  "cuatro": {
+    "last_modified": "2024-10-26T15:53:30.873042",
+    "size": 23,
+    "type": "text"
+  }
+}
